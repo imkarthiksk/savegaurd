@@ -1,0 +1,33 @@
+/* Reset default spacing */
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f5f7fb;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Smooth text rendering */
+
+* {
+  box-sizing: border-box;
+}
+
+/* Card spacing improvement */
+
+.card {
+  border: none;
+  border-radius: 10px;
+}
+
+/* Progress bar height */
+
+.progress {
+  height: 12px;
+}
+
+/* Navbar shadow */
+
+.navbar {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
